@@ -1,0 +1,7 @@
+{
+  "name": "RideGenie",
+  "description": "A smart ride-booking application featuring real-time simulated tracking and AI-powered destination insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
